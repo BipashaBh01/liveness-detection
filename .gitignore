@@ -5,3 +5,9 @@ __pycache__/
 venv/
 .venv/
 env/
+.env
+data/
+*.mp4
+*.pt
+*.ckpt
+*.onnx
